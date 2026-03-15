@@ -1,0 +1,81 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "EntityModelBinder",
+  "projectDescription": "A Laravel-inspired route model binder for ASP.NET Core that automatically resolves database entities from route parameters, eliminating repetitive lookup code in API controllers.",
+  "theme": "mint",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/how-it-works",
+              "concepts/ientity-interface",
+              "concepts/entity-key-types"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/custom-keys",
+              "guides/configuration",
+              "guides/swagger-support",
+              "guides/real-world-example"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Classes & Interfaces",
+            "pages": [
+              "api/ientity",
+              "api/entity-model-binder",
+              "api/entity-model-binder-options",
+              "api/entity-model-binder-provider",
+              "api/entity-key-attribute"
+            ]
+          },
+          {
+            "group": "Extensions",
+            "pages": [
+              "api/add-entity-model-binder"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Automatic entity resolution from route parameters using Entity Framework Core",
+    "Support for int, Guid, and string key types",
+    "Custom column binding via [EntityKey] attribute",
+    "Configurable default primary key column name and type",
+    "Swagger/OpenAPI schema ID support",
+    "Compatible with .NET 8, 9, and 10"
+  ],
+  "publicApiSurface": [
+    "IEntity interface",
+    "EntityModelBinder<T> class",
+    "EntityModelBinderProvider<TDatabaseContext> class",
+    "EntityModelBinderOptions class",
+    "EntityKeyAttribute class",
+    "EntityKeyType enum (Int, Guid, String)",
+    "IServiceCollection.AddEntityModelBinder<TDatabaseContext>(Action<EntityModelBinderOptions>?) extension method"
+  ]
+}
